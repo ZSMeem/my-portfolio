@@ -94,6 +94,7 @@ AWS EC2, AWS S3, AWS RDS, AWS IAM, AWS Amplify, Docker, basic ECR/ECS exposure
 ## Achievements
 
 ### Honors and Awards
+![Honors and Awards](https://zsmeem.github.io/my-portfolio/images/achievements/1795194092283.jpeg)
 - Graduate Research and Creative Activity (GRACA) Scholarship, University of Nebraska at Omaha, $5,000, Summer 2026.
 - Honorable Mention, UNO C-BYTES Research Showcase, poster titled "A Comparative Analysis of Congestion Control Algorithms in Large-Scale Datacenters," Dec. 2025.
 - ICPC AlgoQueen 2024 Finalist, Global Rank 9, Top 1%.
