@@ -199,6 +199,7 @@ export const defaultPortfolioData = {
         "Three-time ICPC Dhaka Regionalist.",
         "1st place among 132 participants, CUET Reception Programming Contest, 2019.",
       ],
+      image: `${ACHIEVEMENT_IMAGE_BASE}/1795194092283.jpeg`,
     },
     {
       category: "Competitive Programming",

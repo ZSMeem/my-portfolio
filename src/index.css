@@ -60,7 +60,7 @@ a {
 .container {
   max-width: 1100px;
   margin: 0 auto;
-  padding: 15px 24px 80px;
+  padding: 20px 24px 80px;
 }
 
 .navbar {
@@ -224,7 +224,7 @@ a {
   grid-template-columns: 1.3fr 1fr;
   gap: 40px;
   align-items: center;
-  margin-bottom: 56px;
+  margin-bottom: 80px;
 }
 
 .section-label {
